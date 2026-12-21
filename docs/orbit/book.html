@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en" data-skin="orbit">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book Orbit Pods</title>
+<meta name="claude:search" content="Booking page of the Orbit Pods hotel website theme. Guests choose a room and dates, add extras, enter their details and pick a payment method while a live summary applies the seasonal offer. Demo checkout with a confirmation screen.">
+<meta name="theme-color" content="#2D5BFF">
+<link rel="stylesheet" href="../assets/fonts/orbit.css">
+<link rel="stylesheet" href="../assets/base.css">
+<link rel="stylesheet" href="theme.css">
+</head>
+<body class="pg-book">
+<a class="skip" href="#main">Skip to content</a>
+<div class="promo"><div class="wrap promo-in"><svg class="ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m10 20-1.25-2.5L6 18"/><path d="M10 4 8.75 6.5 6 6"/><path d="m14 20 1.25-2.5L18 18"/><path d="m14 4 1.25 2.5L18 6"/><path d="m17 21-3-6h-4"/><path d="m17 3-3 6 1.5 3"/><path d="M2 12h6.5L10 9"/><path d="m20 10-1.5 2 1.5 2"/><path d="M22 12h-6.5L14 15"/><path d="m4 10 1.5 2L4 14"/><path d="m7 21 3-6-1.5-3"/><path d="m7 3 3 6h4"/></svg><p><b data-o="season">Winter</b> · <span data-o="title">Winter mode: 35% off</span> · code <b class="code" data-o="code">COZY35</b></p><a href="index.html#offers">See offers</a></div></div>
+<header class="nav"><div class="wrap nav-in">
+<a class="logo" href="index.html" aria-label="Orbit Pods home"><span class="lg-orbit" aria-hidden="true"><i></i></span><span>orbit pods</span></a>
+<nav class="links" id="links" aria-label="Main"><a href="index.html">Home</a><a href="rooms.html">Rooms</a><a href="book.html" aria-current="page">Book</a><a href="verify.html">Verified</a><a href="experiences.html">Experiences</a></nav>
+<a class="btn btn-sm" href="book.html">Book now</a>
+<button class="menu" type="button" aria-expanded="false" aria-controls="links"><svg class="ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></svg>Menu</button>
+</div></header>
+<main id="main">
+<section class="band book"><div class="wrap">
+<div class="book-head"><h1>Book your stay</h1><p class="small" style="font-size:17px">Two minutes, no account needed. Your seasonal discount is already in the total.</p>
+<ol class="steps" aria-label="Booking steps"><li class="done"><svg class="ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Room and dates</li><li class="on" aria-current="step">Your details</li><li>Payment</li><li>Confirmed</li></ol></div>
+<div class="book-grid">
+<form id="book-form" class="book-form" aria-label="Booking form">
+<fieldset class="card fs"><legend>Your stay</legend>
+<div class="f-grid">
+<label class="f wide"><span>Room</span><select id="room" name="room"><option value="king">Galaxy King · ¥18,900 per night</option><option value="twin">Crew Room · ¥16,800 per night</option><option value="suite">Skyline Suite · ¥32,800 per night</option><option value="studio">Solo Pod · ¥9,800 per night</option></select></label>
+<label class="f"><span>Check-in</span><input type="date" id="in" name="in" value="2027-01-08" required></label>
+<label class="f"><span>Check-out</span><input type="date" id="out" name="out" value="2027-01-11" required></label>
+<label class="f"><span>Guests</span><select id="guests" name="guests"><option value="1">1 guest</option><option value="2" selected>2 guests</option><option value="3">3 guests</option><option value="4">4 guests</option></select></label>
+<div class="f"><span>Offer code</span><div class="code-row"><input id="code" name="code" placeholder="Leave empty for auto-apply" autocomplete="off" spellcheck="false"><button class="btn alt btn-sm" type="button" id="apply">Apply</button></div></div>
+<p id="code-msg" class="wide" role="status" data-ok="true">Winter mode: 35% off applied automatically.</p>
+</div></fieldset>
+<fieldset class="card fs"><legend>Guest details</legend>
+<div class="f-grid">
+<label class="f"><span>First name</span><input id="first" name="first" autocomplete="given-name" required></label>
+<label class="f"><span>Last name</span><input id="last" name="last" autocomplete="family-name" required></label>
+<label class="f"><span>Email</span><input type="email" id="email" name="email" autocomplete="email" required></label>
+<label class="f"><span>Phone</span><input type="tel" id="phone" name="phone" autocomplete="tel" required></label>
+<label class="f"><span>Arrival time</span><select id="arrival" name="arrival"><option>Not sure yet</option><option>Before 3 pm (early check-in request)</option><option selected>3 pm to 6 pm</option><option>6 pm to 10 pm</option><option>After 10 pm</option></select></label>
+<label class="f"><span>Travelling for</span><select id="purpose" name="purpose"><option>Fun</option><option>Work</option><option>A celebration</option></select></label>
+<label class="f wide"><span>Special requests</span><textarea id="notes" name="notes" placeholder="Allergies, a birthday surprise, a quiet room..."></textarea></label>
+</div></fieldset>
+<fieldset class="card fs"><legend>Add-ons</legend>
+<label class="addon"><input type="checkbox" name="addon" id="ad-breakfast" value="breakfast" data-name="Breakfast for two" data-price="2200" data-per="night" checked><svg class="ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 2v2"/><path d="M14 2v2"/><path d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1"/><path d="M6 2v2"/></svg><span>Breakfast for two</span><small>¥2,200 per night</small></label>
+<label class="addon"><input type="checkbox" name="addon" id="ad-late" value="late" data-name="Late checkout, 2 pm" data-price="3000" data-per="stay"><svg class="ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><span>Late checkout, 2 pm</span><small>¥3,000 per stay</small></label>
+<label class="addon"><input type="checkbox" name="addon" id="ad-pickup" value="pickup" data-name="Airport pickup" data-price="8800" data-per="stay"><svg class="ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></svg><span>Airport pickup</span><small>¥8,800 per stay</small></label>
+<label class="addon"><input type="checkbox" name="addon" id="ad-spa" value="spa" data-name="Spa day pass" data-price="3500" data-per="stay"><svg class="ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg><span>Spa day pass</span><small>¥3,500 per stay</small></label>
+</fieldset>
+<fieldset class="card fs"><legend>Payment</legend>
+<div class="pay-opts">
+<label><input type="radio" name="pay" id="pay-card" value="card" checked><svg class="ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="5" rx="2"/><path d="M2 10h20"/></svg>Card</label>
+<label><input type="radio" name="pay" id="pay-apple" value="apple"><svg class="ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></svg>Apple Pay</label>
+<label><input type="radio" name="pay" id="pay-google" value="google"><svg class="ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></svg>Google Pay</label>
+<label><input type="radio" name="pay" id="pay-paypal" value="paypal"><svg class="ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>PayPal</label>
+<label><input type="radio" name="pay" id="pay-klarna" value="klarna"><svg class="ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></svg>Pay in 3</label>
+<label><input type="radio" name="pay" id="pay-hotel" value="hotel"><svg class="ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 4v16"/><path d="M2 8h18a2 2 0 0 1 2 2v10"/><path d="M2 17h20"/><path d="M6 8v9"/></svg>Pay at hotel</label>
+</div>
+<div class="f-grid" id="card-fields">
+<label class="f wide"><span>Card number</span><input id="card-number" name="cardnumber" inputmode="numeric" autocomplete="cc-number" placeholder="1234 5678 9012 3456"></label>
+<label class="f"><span>Expiry</span><input id="card-exp" name="cardexp" autocomplete="cc-exp" placeholder="MM / YY"></label>
+<label class="f"><span>Security code</span><input id="card-cvc" name="cvc" inputmode="numeric" autocomplete="cc-csc" placeholder="123"></label>
+</div>
+</fieldset>
+<label class="terms"><input type="checkbox" id="terms" name="terms" required><span>I agree to the booking terms and the free cancellation policy (up to 48 hours before arrival).</span></label>
+<button class="btn btn-lg" id="pay-btn" type="submit">Confirm and pay ¥47,801</button>
+<p class="small"><svg class="ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg> Demo checkout: no payment is taken and nothing is sent to the hotel.</p>
+</form>
+<aside class="summary card" aria-live="polite" aria-label="Price summary">
+<img id="s-img" src="../assets/img/room-king.jpg" alt="Galaxy King">
+<div class="s-top"><b id="s-room">Galaxy King</b><span id="s-dates">Jan 8, 2027 to Jan 11, 2027 · 3 nights</span><span id="s-guests">2 guests</span></div>
+<div id="s-lines">
+<div class="line"><span>¥18,900 × 3 nights</span><b>¥56,700</b></div>
+<div class="line deal"><span>Winter offer, COZY35 (−35%)</span><b>−¥19,845</b></div>
+<div class="line"><span>Breakfast for two</span><b>+¥6,600</b></div>
+<div class="line"><span>Taxes and fees (10%)</span><b>¥4,346</b></div>
+</div>
+<div class="s-total"><span>Total</span><b id="s-total">¥47,801</b></div>
+<p id="s-save" class="save">You save ¥19,845 with winter pricing</p>
+<ul class="s-trust"><li><svg class="ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg>Verified hotel, licence SHB 2026-0713</li><li><svg class="ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/><path d="m9 16 2 2 4-4"/></svg>Free cancellation to 48 h before</li><li><svg class="ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>Secure checkout with 3-D Secure</li></ul>
+</aside>
+</div>
+<section id="confirm" class="confirm card" hidden tabindex="-1" aria-label="Booking confirmed">
+<span class="chip"><svg class="ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.8 11.3 2 22l10.7-3.79"/><path d="M4 3h.01"/><path d="M22 8h.01"/><path d="M15 2h.01"/><path d="M22 20h.01"/><path d="m22 2-2.24.75a2.9 2.9 0 0 0-1.96 3.12c.1.86-.57 1.63-1.45 1.63h-.38c-.86 0-1.6.6-1.76 1.44L14 10"/><path d="m22 13-.82-.33c-.86-.34-1.82.2-1.98 1.11c-.11.7-.72 1.22-1.43 1.22H17"/><path d="m11 2 .33.82c.34.86-.2 1.82-1.11 1.98C9.52 4.9 9 5.52 9 6.23V7"/><path d="M11 13c1.93 1.93 2.83 4.17 2 5-.83.83-3.07-.07-5-2-1.93-1.93-2.83-4.17-2-5 .83-.83 3.07.07 5 2Z"/></svg>Booking confirmed</span>
+<h2>You’re booked, <span id="c-name">friend</span>.</h2>
+<p>Your reference is <b class="code" id="c-id"></b>. A confirmation would go to <b id="c-email"></b> (this demo sends nothing).</p>
+<dl><div><dt>Room</dt><dd id="c-room"></dd></div><div><dt>Dates</dt><dd id="c-dates"></dd></div><div><dt>Total</dt><dd id="c-total"></dd></div></dl>
+<div class="row"><a class="btn" href="verify.html#check"><svg class="ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg>Verify this booking</a><a class="btn alt" href="index.html">Back to home</a></div>
+</section>
+</div></section>
+</main>
+<footer class="foot"><div class="wrap">
+<div class="foot-grid">
+<div class="foot-brand"><a class="logo" href="index.html"><span class="lg-orbit" aria-hidden="true"><i></i></span><span>orbit pods</span></a><p>A design pod hotel in Shibuya with a sauna floor, a sky bar and a kitchen open until 3 am.</p><a class="foot-v" href="verify.html"><svg class="ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg>Verified hotel · licence SHB 2026-0713</a></div>
+<div><h4>Explore</h4><ul><li><a href="index.html">Home</a></li><li><a href="rooms.html">Rooms</a></li><li><a href="book.html">Book</a></li><li><a href="verify.html">Verified</a></li><li><a href="experiences.html">Experiences</a></li><li><a href="experiences.html#contact">Contact</a></li></ul></div>
+<div><h4>Visit</h4><ul><li>2-14-7 Dogenzaka, Shibuya-ku, Tokyo 150-0043</li><li>Shibuya, Tokyo, Japan</li></ul></div>
+<div><h4>Say hi</h4><ul><li>+81 3-555-0198</li><li>hello@orbitpods.example</li><li>@orbit.pods on Instagram</li></ul></div>
+</div>
+<div class="foot-bottom"><span>© 2026 Orbit Pods</span><span>Holo Bento theme · sample content and photos</span></div>
+</div></footer>
+<script src="config.js"></script>
+<script src="../assets/hotel.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
